@@ -38,7 +38,6 @@ h2 {
 
 .bototmleft-btn {
     font-family: 'Syne', sans-serif;
-    border-radius: 0 0 0 15px;
     display: inline-block;
     padding: 10px 20px;
     background-color: greenyellow;
@@ -47,11 +46,20 @@ h2 {
 
 .bottomright-btn {
     font-family: 'Syne', sans-serif;
-    border-radius: 0 0 15px 0;
     display: inline-block;
     padding: 10px 20px;
     background-color: yellow;
     color: black;
+}
+
+.bottom-btn {
+    font-family: 'Syne', sans-serif;
+    display: inline-block;
+    border-radius: 0 0 15px 15px;
+    padding: 10px 20px;
+    background-color: purple;
+    color: white;
+    grid-column: 1 / -1;
 }
 .pages {
     display: grid;
